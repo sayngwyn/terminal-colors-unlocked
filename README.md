@@ -26,7 +26,7 @@ Pick the colour of terminal text, separate from your Pip-Boy. It works with Pip-
 - **A settings holotape.** For players without MCM: the same presets and colour steps. It appears once among your holotapes. Play it inside a terminal to see changes as you make them.
 - **A light plugin.** ESL-flagged, so it takes no load order slot.
 
-<p align="center"><img alt="The mod's MCM page with presets, sliders and a terminal preview" src="docs/screenshots/mcm.png"></p>
+<p align="center"><img alt="The mod's MCM page with presets, sliders and a terminal preview" src="docs/screenshots/mcm-v2.png"></p>
 <p align="center"><sub><i>The MCM page: choose a preset or set red, green and blue, and the preview shows the colour before you open a terminal.</i></sub></p>
 
 ## Install
